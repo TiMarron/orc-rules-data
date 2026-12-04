@@ -10,7 +10,7 @@
     "revision": "2024-first"
   },
   "review": "assistant",
-  "edited": false,
+  "edited": true,
   "members": [
     "creature.werebear",
     "creature.wererat",
@@ -19,5 +19,6 @@
   ],
   "adjustments": [
     "adjustment.werecreature"
-  ]
+  ],
+  "editNote": "Compared with pages 344–345: the wererat is printed among the werecreatures; the source document names no family for it, so a curated map supplies the one the book prints."
 }
